@@ -1,0 +1,16 @@
+name: "Keep APi Alive"
+
+on: 
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: 
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Curl Render APi
+        run : |
+          curl -s https://pwserver.onrender.com/api/protected || echo "API Down"
+
+
