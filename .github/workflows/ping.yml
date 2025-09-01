@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps: 
       - name: Curl Render APi
-        run : |
+        run: |
           curl -s https://pwserver.onrender.com/api/protected || echo "API Down"
 
 
